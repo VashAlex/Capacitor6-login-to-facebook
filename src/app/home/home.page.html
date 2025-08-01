@@ -1,0 +1,29 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Facebook Login Test
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Facebook Login Test</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div id="container">
+    <div>
+      <ion-button 
+        expand="block" 
+        class="facebook-login-btn" 
+        (click)="signInWithFacebook()"
+        [disabled]="isLoading">
+        <ion-spinner *ngIf="isLoading" name="crescent"></ion-spinner>
+        <span *ngIf="!isLoading">Login to Facebook</span>
+        <span *ngIf="isLoading">Loading...</span>
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

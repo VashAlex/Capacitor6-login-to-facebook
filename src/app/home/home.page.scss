@@ -1,0 +1,78 @@
+#container {
+  text-align: center;
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #8c8c8c;
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+
+.facebook-login-btn {
+  --background: #1877f2;
+  --color: white;
+  --border-radius: 8px;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  font-weight: 600;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.user-info {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.user-info ion-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.user-info ion-card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 12px 12px 0 0;
+}
+
+.user-info ion-card-title {
+  color: white;
+  font-weight: 600;
+}
+
+.user-info p {
+  margin: 8px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.sign-out-btn {
+  margin-top: 20px;
+  --border-radius: 8px;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  font-weight: 600;
+}

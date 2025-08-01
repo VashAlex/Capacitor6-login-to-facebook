@@ -1,0 +1,7 @@
+{
+  "name": "facebook-login-test",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
